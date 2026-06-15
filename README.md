@@ -1,1 +1,0 @@
-Parfait ! Logo ToTheMoonFK — fusée, chandelles vertes, globe. Je vais construire le site autour de cette identité : spatial, ambitieux, high-tech.
